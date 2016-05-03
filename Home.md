@@ -1,4 +1,4 @@
-# CPU_Process_Manager
+## CPU_Process_Manager
 
 The CPU_Process_Manager library allows you to manage parallel computing under IDL. 
 
