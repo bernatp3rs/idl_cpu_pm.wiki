@@ -59,7 +59,8 @@ The following routine is the commented example:
         task_id=cpu_tm->call_function('add_value',array[i])
       endfor
   
-      ; There is no more work to be done, so receive all the outstanding results from the slaves
+      ; There is no more work to be done, so receive all the outstanding 
+      ; results from the slaves
       for i=0, n_cpu-1 do begin
         task_id=cpu_tm->waitend()
         array_2[task_id]=cpu_tm->getresult(task_id)
