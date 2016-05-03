@@ -7,7 +7,7 @@ The execution of every session is independent of the other sessions and they wil
 
 It is very important to note that there some limitations:
 * The cpu_process_manager cannot be used in the IDL virtual machine.
-* Object references cannot be transferred between processes. 
+* Only object references cannot be transferred between processes. 
 * Only procedures, functions and batch files are allowed to be used with the library. Object methods cannot be called.
 * From the main session, all data is copied in the child processes, which may affect the performance of your application if the amount of data involved is large. The use of shared memory segments may offer a more efficient way to share data. 
      
