@@ -1,10 +1,8 @@
-## Tutorial
+### How to use the library
 
 This tutorial attempts to provide a friendly guide to start using the CPU Process Manager Library, a utility to manage parallel computing in IDL.
 
 This library is composed of 2 files; the xIDL_IDLBridge which is an extension of the IDL_IDLBridge object and the function Get_CPU_Process_Manager which returns the Process Manager, the object controlling a list of xIDL_IDLBridges instances. 
-
-### How to use the library
 
 You first have to initialize the Process Manager. This action must be performed only once:
 
