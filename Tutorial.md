@@ -1,4 +1,4 @@
-### How to use the library
+## How to use the library
 
 This tutorial attempts to provide a friendly guide to start using the CPU Process Manager Library, a utility to manage parallel computing in IDL.
 
