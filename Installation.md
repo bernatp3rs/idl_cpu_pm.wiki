@@ -1,4 +1,4 @@
-### Steps to install the library 
+## Steps to install the library 
 
 1. Download the code as a ZIP file to your hard drive.
 
