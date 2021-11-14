@@ -20,6 +20,7 @@ https://www.l3harrisgeospatial.com/Support/Self-Help-Tools/Help-Articles/Help-Ar
 Some users are experiencing problems when using the IDL-Python bridge in the slave sessions. The Python executable needs to be added to the PATH environment variable and this information is not passed by default:
 
 To solve this issue, execute the following code to make sure that Python is visible after the general setup:
+ 
     cpu_pm->setup
     cpu_pm->Execute_All, idlStmt, nowait=nowait
 
