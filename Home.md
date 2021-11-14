@@ -25,6 +25,7 @@ To solve this issue, execute the following code to make sure that Python is visi
     cpu_pm->Execute_All, idlStmt, nowait=nowait
 
 Where idlStmt should be something like (this is a Linux solution):
+ 
     spawn, 'setenv PATH /usr/local/anaconda3:${PATH}'
     spawn, 'setenv LD_LIBRARY_PATH ${LD_LIBRARY_PATH}:/usr/local/anaconda3/linux_34x/lib:/usr/local/idl/bin/bin.linux.x86_64'
 
